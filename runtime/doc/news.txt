@@ -89,6 +89,8 @@ EDITOR
 EVENTS
 
 • |TermRequest| also fires for OSC 52 (clipboard) sequences. |terminal-osc52|
+• |FileRenamed| is triggered when the file of an 'autoread' buffer is renamed
+  but the buffer isn't, so the buffer can follow it.
 
 HIGHLIGHTS
 
